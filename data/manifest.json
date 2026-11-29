@@ -1,38 +1,6 @@
 {
  "files": [
   {
-   "collected": 1795044647,
-   "file": "1795044647.json",
-   "items": 558,
-   "markets": 8,
-   "sha256": "40c53473b07f70b40ba02ea1c8f9c3d3b8929ea8e653c414e0c551acf92cde3e",
-   "size": 170908
-  },
-  {
-   "collected": 1795048246,
-   "file": "1795048246.json",
-   "items": 557,
-   "markets": 8,
-   "sha256": "251a5c0aaeb39d110bb991c725d2e00eb7f0b67ea5a4e8af236becada44ce984",
-   "size": 170471
-  },
-  {
-   "collected": 1795053644,
-   "file": "1795053644.json",
-   "items": 557,
-   "markets": 8,
-   "sha256": "8c5debdfd181f2c8c6e3ad0900c835bf6f85ce8d4b3ab93016adad109adb76b0",
-   "size": 170709
-  },
-  {
-   "collected": 1795059047,
-   "file": "1795059047.json",
-   "items": 558,
-   "markets": 8,
-   "sha256": "2b4ced307c451e3c892bea3c4f01f675c85acc7033145fdb5423339809579ffe",
-   "size": 170828
-  },
-  {
    "collected": 1795063545,
    "file": "1795063545.json",
    "items": 558,
@@ -1551,8 +1519,16 @@
    "markets": 8,
    "sha256": "783195a0805fc14794b188bdf5726afdd3a3c756a5ea6ab388a7350885da979c",
    "size": 167798
+  },
+  {
+   "collected": 1795926646,
+   "file": "1795926646.json",
+   "items": 560,
+   "markets": 8,
+   "sha256": "7d09008e498f7f090d8cd13fc89df1ba04837c8deb0d1812af8d96baffecc21a",
+   "size": 166278
   }
  ],
  "format": 1,
- "generated": 1795907133
+ "generated": 1795926705
 }
