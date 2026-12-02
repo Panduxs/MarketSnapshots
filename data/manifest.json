@@ -1,150 +1,6 @@
 {
  "files": [
   {
-   "collected": 1795239044,
-   "file": "1795239044.json",
-   "items": 560,
-   "markets": 8,
-   "sha256": "9c2843e7d36fa8298d6d521cbea91075c64b16c29d2c7de043fd2292daa1e9be",
-   "size": 170804
-  },
-  {
-   "collected": 1795243544,
-   "file": "1795243544.json",
-   "items": 559,
-   "markets": 8,
-   "sha256": "e8f03d7aada1bed1d9e0258560b5d58e74ec986b744ff66d49d6c9bd8c9cd40b",
-   "size": 170798
-  },
-  {
-   "collected": 1795253444,
-   "file": "1795253444.json",
-   "items": 560,
-   "markets": 8,
-   "sha256": "d19d5dc241a115637e0439ae7d80b8b09db40aa641dce46a6a4eb6414fbfdaec",
-   "size": 170491
-  },
-  {
-   "collected": 1795257046,
-   "file": "1795257046.json",
-   "items": 560,
-   "markets": 8,
-   "sha256": "4a9eb8208af842fe1caf379049b1b0e544c6ba4d3269ce42860c80866b82f49f",
-   "size": 170493
-  },
-  {
-   "collected": 1795260648,
-   "file": "1795260648.json",
-   "items": 559,
-   "markets": 8,
-   "sha256": "bfc16fafc37ba1e665b6253dcf1fa54a35cccc9472b3c78de2e495ee8e930799",
-   "size": 170388
-  },
-  {
-   "collected": 1795264247,
-   "file": "1795264247.json",
-   "items": 559,
-   "markets": 8,
-   "sha256": "1bc0d911301a04ecbf1395b83daceda7087895351ae952bf46621e2545f56e95",
-   "size": 170172
-  },
-  {
-   "collected": 1795268747,
-   "file": "1795268747.json",
-   "items": 559,
-   "markets": 8,
-   "sha256": "d8cc753f17fff3ff4685fcbb3c48357038264547c4055a8a3e212c4b91293309",
-   "size": 170095
-  },
-  {
-   "collected": 1795271446,
-   "file": "1795271446.json",
-   "items": 559,
-   "markets": 8,
-   "sha256": "bf17c98d0d3de4ca91c079b103bf9b9de68b0a57f61aa0a7d4b10f24ce818e66",
-   "size": 170130
-  },
-  {
-   "collected": 1795275039,
-   "file": "1795275039.json",
-   "items": 559,
-   "markets": 8,
-   "sha256": "758b69d97f554142d8cd92305e6c8d7df83c6b92f4bddcb29f3f0220a73c9247",
-   "size": 170134
-  },
-  {
-   "collected": 1795278651,
-   "file": "1795278651.json",
-   "items": 559,
-   "markets": 8,
-   "sha256": "23f9239795945bceb88ae9f0ef2d724263bfebdb173883acc14fb677f4679d81",
-   "size": 170214
-  },
-  {
-   "collected": 1795281349,
-   "file": "1795281349.json",
-   "items": 558,
-   "markets": 8,
-   "sha256": "bbfe4cfdd5857a7a3ee813050ad93f3ce7a6aa186c3ae1892558fdbfe6a376fc",
-   "size": 170262
-  },
-  {
-   "collected": 1795284946,
-   "file": "1795284946.json",
-   "items": 559,
-   "markets": 8,
-   "sha256": "8e4ee34aa77ed20082aa89ea95d9bcc2053556b5ec0215229230c7007bab6c3b",
-   "size": 170543
-  },
-  {
-   "collected": 1795289448,
-   "file": "1795289448.json",
-   "items": 560,
-   "markets": 8,
-   "sha256": "82d9a8a1e78a314071770ee4d31c71d0bbc1f227eb9bd88ea3a6eeb0bcbaf3d0",
-   "size": 170638
-  },
-  {
-   "collected": 1795292146,
-   "file": "1795292146.json",
-   "items": 560,
-   "markets": 8,
-   "sha256": "0b2fe85a2f110d56053defe5859f237b4bdb158a74b51d003ebe558f1d4b0e18",
-   "size": 170339
-  },
-  {
-   "collected": 1795295747,
-   "file": "1795295747.json",
-   "items": 558,
-   "markets": 8,
-   "sha256": "6e35add70f20c938284f594d1172acbef7480403b966c582a909fcda45f82c69",
-   "size": 170188
-  },
-  {
-   "collected": 1795299346,
-   "file": "1795299346.json",
-   "items": 558,
-   "markets": 8,
-   "sha256": "893d3b221f10ab1fdc15024d809848652beea14e58b7d6311606e810db0045b2",
-   "size": 170187
-  },
-  {
-   "collected": 1795302944,
-   "file": "1795302944.json",
-   "items": 558,
-   "markets": 8,
-   "sha256": "fe29421e7e5e1c8905df243a4483a9bcf0525685d7adb35b7a28c1369d21b829",
-   "size": 170132
-  },
-  {
-   "collected": 1795307445,
-   "file": "1795307445.json",
-   "items": 558,
-   "markets": 8,
-   "sha256": "4d7a1ec5aff92e13bdbfe89e725a61379cdb2b2f3e7ddc428bb54e748fe7080e",
-   "size": 170262
-  },
-  {
    "collected": 1795311944,
    "file": "1795311944.json",
    "items": 558,
@@ -1223,8 +1079,16 @@
    "markets": 8,
    "sha256": "d8a629465ea806b1f47b0cb90b88effb431596ea8ce5c069a4048cbf8b309d40",
    "size": 167629
+  },
+  {
+   "collected": 1796171448,
+   "file": "1796171448.json",
+   "items": 558,
+   "markets": 8,
+   "sha256": "baebb9149e17b8c835e7a23a464548b4686e8fa0b72c033a4d10b007acf693ab",
+   "size": 167384
   }
  ],
  "format": 1,
- "generated": 1796102306
+ "generated": 1796172080
 }
