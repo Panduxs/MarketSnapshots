@@ -1,62 +1,6 @@
 {
  "files": [
   {
-   "collected": 1795717849,
-   "file": "1795717849.json",
-   "items": 558,
-   "markets": 8,
-   "sha256": "fcbd6630b68851fb1e61e9d00f0a7e6dacae7a468d8409f1403b407ecb3be728",
-   "size": 168474
-  },
-  {
-   "collected": 1795722355,
-   "file": "1795722355.json",
-   "items": 558,
-   "markets": 8,
-   "sha256": "650e075debf3552db669ce6ad45eb5af41ca9a01194fdb15390e0fb96a1aa1b8",
-   "size": 167622
-  },
-  {
-   "collected": 1795725052,
-   "file": "1795725052.json",
-   "items": 558,
-   "markets": 8,
-   "sha256": "c36ae6c215120c602661b9af2f7c99798eafedbab334a78222c993004521ddce",
-   "size": 167621
-  },
-  {
-   "collected": 1795728649,
-   "file": "1795728649.json",
-   "items": 558,
-   "markets": 8,
-   "sha256": "5da9d918d3a056afc5484ff2ebc0f5852b2d2d534fe23a572fc0aee633f53bcd",
-   "size": 167621
-  },
-  {
-   "collected": 1795732246,
-   "file": "1795732246.json",
-   "items": 560,
-   "markets": 8,
-   "sha256": "8f3c0573f50db2d6e1b4b1d8083292d3e09d8cb2ce76257fef4ceb13f1a355d7",
-   "size": 168622
-  },
-  {
-   "collected": 1795735845,
-   "file": "1795735845.json",
-   "items": 560,
-   "markets": 8,
-   "sha256": "44b4329139244884231b1c4808648fc8874fd864646b2eb3586dbbe934afe61a",
-   "size": 168706
-  },
-  {
-   "collected": 1795740348,
-   "file": "1795740348.json",
-   "items": 560,
-   "markets": 8,
-   "sha256": "2ba9747011c91235d0a5a574c220c5419c1cfcc159d784c534ba74fdfdb4e829",
-   "size": 168693
-  },
-  {
    "collected": 1795744847,
    "file": "1795744847.json",
    "items": 560,
@@ -415,8 +359,16 @@
    "markets": 8,
    "sha256": "02633fdcf7a2a7680154260a0d0112e1b5ab78b60a1b4fbfd617dfe2026d3f6e",
    "size": 166437
+  },
+  {
+   "collected": 1796604346,
+   "file": "1796604346.json",
+   "items": 564,
+   "markets": 8,
+   "sha256": "babf6c3b0ce50b32dcba0e79eef24e0c2f700a8cbe761a87ef82b9e2f1456c19",
+   "size": 165963
   }
  ],
  "format": 1,
- "generated": 1796581382
+ "generated": 1796604446
 }
