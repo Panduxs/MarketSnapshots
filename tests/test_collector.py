@@ -111,6 +111,36 @@ class CollectorTest(unittest.TestCase):
                   for rec in market["items"].values()]
         self.assertTrue(prices and all(price == 55 for price in prices))
 
+    def test_snapshots_older_than_a_week_are_pruned(self):
+        now = int(time.time())
+        old_epoch = now - 7 * 86400 - 3600
+        fresh_epoch = now - 7 * 86400 + 3600
+        os.makedirs(collector.DATA_DIR, exist_ok=True)
+        for epoch in (old_epoch, fresh_epoch):
+            bundle = {
+                "format": 1,
+                "collected": epoch,
+                "items": {"item_a": {"name": "Item A",
+                                     "category": "Other"}},
+                "markets": [{
+                    "world": "w", "domain": "d", "zone": "z",
+                    "collected": epoch,
+                    "items": {"item_a": {"l": 50, "q": 10, "n": 1,
+                                         "t": 10, "u": 5.0}},
+                }],
+            }
+            path = os.path.join(collector.DATA_DIR, "%d.json" % epoch)
+            with open(path, "w") as handle:
+                json.dump(bundle, handle)
+        # Same content as the fresh file: no new snapshot is written,
+        # but the prune still runs.
+        self.serve(fresh_epoch, 50)
+        self.assertEqual(collector.main(), 0)
+        self.assertEqual(self.data_files(), ["%d.json" % fresh_epoch])
+        with open(collector.MANIFEST_PATH) as handle:
+            listed = [entry["file"] for entry in json.load(handle)["files"]]
+        self.assertEqual(listed, ["%d.json" % fresh_epoch])
+
 
 if __name__ == "__main__":
     unittest.main()

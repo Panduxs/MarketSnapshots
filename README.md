@@ -12,7 +12,7 @@ nothing about players.
 
 The collector does not touch the game or any account. It reads the feed,
 builds one snapshot per change, and the scheduled workflow commits it.
-Snapshots older than 10 days are deleted, so the repo stays small.
+Snapshots older than 7 days are deleted, so the repo stays small.
 
 ## Files
 
@@ -25,7 +25,7 @@ Snapshots older than 10 days are deleted, so the repo stays small.
   ingredients.
 - `tests/` - tests for the collect and write rules.
 - `.github/workflows/collect-market.yml` - the hourly job. It commits to
-  `data/` and prunes files older than 10 days. If a run fails it leaves the
+  `data/` and prunes files older than 7 days. If a run fails it leaves the
   data alone and opens an issue.
 
 ## Snapshot format

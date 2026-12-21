@@ -56,7 +56,7 @@ PICKS = [
 MIN_MARKETS = 2
 MAX_ITEMS = 400
 MAX_INGREDIENTS = 800
-RETENTION_DAYS = 10
+RETENTION_DAYS = 7
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
