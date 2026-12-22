@@ -2,7 +2,11 @@ name: Collect market snapshots
 
 on:
   schedule:
+    # Two slots each hour: GitHub drops or delays many scheduled runs.
+    # The collector writes nothing when the market data has not changed,
+    # so a second attempt only adds a commit when there is real news.
     - cron: '17 * * * *'
+    - cron: '47 * * * *'
   workflow_dispatch:
 
 permissions:
