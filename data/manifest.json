@@ -1063,8 +1063,16 @@
    "markets": 8,
    "sha256": "da67d29a98dfabdbc0e9b1bbf0fceab30de45f1237a8d60b3cc8b91fbc174042",
    "size": 167538
+  },
+  {
+   "collected": 1798376456,
+   "file": "1798376456.json",
+   "items": 566,
+   "markets": 8,
+   "sha256": "ea08805eb82f7fad6a45915da676fcaf378693f7900b40cb381ba738e56ae8bf",
+   "size": 167536
   }
  ],
  "format": 1,
- "generated": 1798372878
+ "generated": 1798376470
 }
