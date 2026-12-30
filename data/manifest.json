@@ -1,14 +1,6 @@
 {
  "files": [
   {
-   "collected": 1798005645,
-   "file": "1798005645.json",
-   "items": 565,
-   "markets": 8,
-   "sha256": "64f17750bd24b78b2e6badcdba023175d2c567a3a8527fd345cd83a4f75da497",
-   "size": 165755
-  },
-  {
    "collected": 1798009245,
    "file": "1798009245.json",
    "items": 566,
@@ -1362,5 +1354,5 @@
   }
  ],
  "format": 1,
- "generated": 1798606886
+ "generated": 1798610469
 }
